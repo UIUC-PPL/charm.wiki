@@ -37,10 +37,14 @@
 
 ## Which information do we need
 
+For a full migration of each user's issues, we need the following information:
+
 - GitHub username
 - GitHub personal access token (can be created by going to *Settings → Developer Settings → Personal access tokens*, *Generate new token*, need only *public_repo* scope)
 
-1. Without the GitHub username and token, issues and comments will be created as the *pplimport* user, but will have the real name (from Redmine) as a comment in the body of the issue/comment (see https://github.com/testppl/charmtest/issues/1 as an example).
+Partial migrations are also possible, with the following restrictions:
+
+1. Without the GitHub username and token, issues and comments will be created as the *pplimport* user, but will have the real name (from Redmine) as text in the body of the issue/comment (see https://github.com/testppl/charmtest/issues/1 as an example).
 
 1. Without the GitHub token, issues and comments will still be created as the *pplimport* user, but will have the GitHub username added to the full name in the body and as assignee (see https://github.com/testppl/charmtest/issues/1897 as an example).
 
