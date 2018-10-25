@@ -32,7 +32,7 @@
 - Body
 
 #### not migrated:
-- Dates of comments (order will still be correct, original date will be added to comment)
+- Dates of comments (the order of comments will still be correct, and original date will be added to the comment)
 
 
 ## Which information do we need
