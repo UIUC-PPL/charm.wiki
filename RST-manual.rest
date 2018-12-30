@@ -80,16 +80,16 @@ Code
         int foo();
         int bar();
 
-    - Specify language: ``.. code-block: fortran`` instead of ``::``
+    - Specify language: ``.. code-block:: fortran`` instead of ``::``
 
     ::
 
-      .. code-block: fortran
+      .. code-block:: fortran
 
          call foo()
          call bar()
 
-    N.B.: As soon as https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788 is merged, we can specify `charmci` as the language for ci-files.
+  N.B.: As soon as https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788 is merged, we can specify `charmci` as the language for ci-files.
 
 Figures
 -------
