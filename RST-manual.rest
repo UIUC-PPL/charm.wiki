@@ -19,6 +19,7 @@ Building the manual
    $ pip install sphinx
    $ cd charm/doc
    $ sphinx-build . test/
+   $ firefox test/index.html
 
 RST primer
 ==========
