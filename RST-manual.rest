@@ -61,6 +61,7 @@ Sections get defined by underlining their title:
 - Second level: ``-----``
 - Third level: ``~~~~~~``
 - Fourth level: ``^^^^^``
+- Fifth level: ``'''''``
 
 Length of the underline has to be the same as the title itself.
 
