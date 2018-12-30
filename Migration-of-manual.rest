@@ -1,0 +1,65 @@
+Code
+====
+
+
+- Inline code:  \`\`int foo()\`\`
+
+- Code blocks:
+    - Automatic syntax highlighting (default language: C++): ``::``
+    ::
+
+      ::
+
+        int foo(int bar);
+
+    ::
+
+        int foo(int bar);
+
+    - Specify language: ``.. code-block: fortran`` instead of ``::``
+
+    ::
+
+      .. code-block: fortran
+
+         call foo()
+
+    N.B.: As soon as https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788 is merged, we can specify `charmci` for ci-files.
+
+Figures
+=======
+
+::
+
+  .. figure:: figures/detailedsim_newer.png
+     :name: BigNetSim1
+     :width: 3.2in
+
+     Figure caption goes here.
+
+
+Tables
+======
+
+::
+
+  .. table:: ILSI_Param solver input parameters.
+     :name: tableref
+
+     ============= ==================== ========================================================
+     C Field Name  Fortran Field Offset Use
+     ============= ==================== ========================================================
+     maxResidual   1                    If nonzero, termination criteria: magnitude of residual.
+     maxIterations 2                    If nonzero, termination criteria: number of iterations.
+     solverIn[8]   3-10                 Solver-specific input parameters.
+     ============= ==================== ========================================================
+
+References
+==========
+
+
+Citations
+=========
+
+Footnotes
+=========
