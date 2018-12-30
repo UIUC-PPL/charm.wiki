@@ -68,10 +68,8 @@ Length of the underline has to be the same as the title itself.
 Code
 ----
 
-
 - Inline code (similar to ``\texttt{}``):  \`\`int foo()\`\`: ``int foo();``
-
-- Code blocks:
+- Code blocks (similar to ``\begin{alltt} .. \end{alltt}``):
     - Automatic syntax highlighting (default language: C++): ``::``
     ::
 
