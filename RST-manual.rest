@@ -24,7 +24,7 @@ Building the manual
 RST primer
 ==========
 
-This section gives a brief overview of reStructuredText (RST).
+This section gives a brief overview of reStructuredText (RST) with the most important items for the Charm++ manual. A more comprehensive manual is available here: http://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html.
 
 N.B.: This wiki entry itself is written in RST - take a look at the source if something is unclear.
 
