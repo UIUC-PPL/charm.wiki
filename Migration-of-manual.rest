@@ -1,8 +1,19 @@
+==========
+RST primer
+==========
+
+N.B.: This wiki entry is written in RST - take a look at the source if something is unclear.
+
+Sections
+========
+
+
+
 Code
 ====
 
 
-- Inline code:  \`\`int foo()\`\`
+- Inline code:  \`\`int foo()\`\`: ``int foo();``
 
 - Code blocks:
     - Automatic syntax highlighting (default language: C++): ``::``
@@ -10,11 +21,8 @@ Code
 
       ::
 
-        int foo(int bar);
-
-    ::
-
-        int foo(int bar);
+        int foo();
+        int bar();
 
     - Specify language: ``.. code-block: fortran`` instead of ``::``
 
@@ -23,8 +31,9 @@ Code
       .. code-block: fortran
 
          call foo()
+         call bar()
 
-    N.B.: As soon as https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788 is merged, we can specify `charmci` for ci-files.
+    N.B.: As soon as https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788 is merged, we can specify `charmci` as the language for ci-files.
 
 Figures
 =======
@@ -41,9 +50,24 @@ Figures
 Tables
 ======
 
+Code:
+
 ::
 
-  .. table:: ILSI_Param solver input parameters.
+  .. table:: Table caption goes here.
+     :name: tableref
+
+     ============= ==================== ========================================================
+     C Field Name  Fortran Field Offset Use
+     ============= ==================== ========================================================
+     maxResidual   1                    If nonzero, termination criteria: magnitude of residual.
+     maxIterations 2                    If nonzero, termination criteria: number of iterations.
+     solverIn[8]   3-10                 Solver-specific input parameters.
+     ============= ==================== ========================================================
+
+Rendered as:
+
+.. table:: Table caption goes here.
      :name: tableref
 
      ============= ==================== ========================================================
@@ -57,6 +81,33 @@ Tables
 References
 ==========
 
+Adding reference labels
+-----------------------
+
+Labels to refer to tables and figures are created by the ``:name:`` property above.
+Create labels for sections like this:
+
+::
+  \.. _my-label:
+
+  Section ABCD
+
+  \===========
+
+Section ABCD can now be referenced with ``my-label`` (note the missing ``_`` and ``:`` in the reference).
+
+
+Referencing labels
+------------------
+
+- With number (best for figures & tables): ``:numref:`reference_name```
+- With text: ``:ref:`reference_name``` (text will be taken from referenced item automatically)
+- With custom text: ``:ref:`Custom text here <reference_name>```
+
+Links
+=====
+
+https::// etc. get parsed as links automatically.
 
 Citations
 =========
