@@ -9,6 +9,7 @@ Workflow
 #. Manual fixes to the RST (ongoing)
 #. Building with Sphinx and readthedocs.io (done)
 #. Integration with the charm.cs.illinois.edu website (to be done)
+#. Remove Latex manual (to be done)
 
 Building the manual
 ===================
