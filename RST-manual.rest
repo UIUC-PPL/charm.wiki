@@ -12,8 +12,6 @@ Workflow
 Building the manual
 ===================
 
-(after https://charm.cs.illinois.edu/gerrit/c/charm/+/3624 has been merged):
-
 ::
 
    $ pip install sphinx
