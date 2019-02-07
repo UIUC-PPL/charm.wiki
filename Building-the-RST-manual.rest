@@ -14,12 +14,26 @@ Workflow
 Building the manual
 ===================
 
-::
+HTML output:
 
-   $ pip install sphinx
+.. code-block:: terminal
+
+   $ pip install sphinx # Only needed once.
    $ cd charm/doc
-   $ sphinx-build . test/
-   $ firefox test/index.html
+   $ sphinx-build . html/ # HTML output is the default.
+   $ firefox html/index.html
+
+
+PDF output:
+
+.. code-block:: terminal
+
+   $ pip install sphinx # Only needed once.
+   $ cd charm/doc
+   $ sphinx-build -b latex . pdf/
+   $ cd pdf
+   $ make
+   $ evince pdf/charm.pdf
 
 RST primer
 ==========
