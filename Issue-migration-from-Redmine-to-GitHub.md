@@ -42,7 +42,7 @@ For a full migration of each user's issues, we need the following information:
 - GitHub **username**.
 - GitHub **personal access token**. This can be created by going to *Settings → Developer Settings → Personal access tokens*, *Generate new token*. We need only the *public_repo* scope.
 
-![](https://imgur.com/hhTFuM6)
+![](https://i.imgur.com/hhTFuM6.png)
 ![](https://imgur.com/XAovlWQ)
 
 Partial migrations are also possible, with the following restrictions:
