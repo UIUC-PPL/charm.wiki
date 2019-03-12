@@ -1,6 +1,6 @@
 We are migrating Charm++'s Redmine issues (https://charm.cs.illinois.edu/redmine/) to Github issues.
 
-**Important:** remember to *unwatch* the Github repository to avoid receiving lots of Email notifications (set notifications setting to *ignoring* on the top right of the repo).
+**Important:** remember to **unwatch** the Github repository to avoid receiving lots of Email notifications (set notifications setting to *ignoring* on the top right of the repo).
 
 ## Which information do we need
 
