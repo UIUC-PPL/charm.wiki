@@ -2,15 +2,6 @@
 The RST manual
 ==============
 
-Workflow
-========
-
-#. Automatic conversion Latex -> RST (done)
-#. Manual fixes to the RST (done)
-#. Building with Sphinx and readthedocs.io (done)
-#. Integration with the charm.cs.illinois.edu website (done)
-#. Remove Latex manual (done)
-
 Building the manual
 ===================
 
