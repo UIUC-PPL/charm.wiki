@@ -16,19 +16,19 @@ Building the manual
 
 HTML output:
 
-.. code-block:: terminal
+.. code-block:: console
 
-   $ pip install sphinx # Only needed once.
+   $ pip install sphinx      # Only needed once.
    $ cd charm/doc
-   $ sphinx-build . html/ # HTML output is the default.
+   $ sphinx-build . html/    # HTML output is the default.
    $ firefox html/index.html
 
 
 PDF output:
 
-.. code-block:: terminal
+.. code-block:: console
 
-   $ pip install sphinx # Only needed once.
+   $ pip install sphinx      # Only needed once.
    $ cd charm/doc
    $ sphinx-build -b latex . pdf/
    $ cd pdf
