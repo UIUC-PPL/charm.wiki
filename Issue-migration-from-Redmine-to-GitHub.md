@@ -43,6 +43,7 @@ Partial migrations are also possible, with the following restrictions:
 #### to check:
 - Category (AMPI, ...); maybe convert into project feature of GitHub
 - Priority
+- Attachments
 
 
 ### Comments on issues
