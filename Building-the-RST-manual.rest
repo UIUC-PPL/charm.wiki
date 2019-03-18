@@ -175,3 +175,10 @@ Citations
 
 Footnotes
 ---------
+
+TODOs
+-----
+
+- Remove old manuals (after 6.9.1 release)
+- add ci-file syntax highlighting (wait for next pygments release)
+- split each manual into multiple .rst files
