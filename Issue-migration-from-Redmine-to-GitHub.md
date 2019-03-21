@@ -8,8 +8,8 @@ For a full migration of each user's issues, we need the following information:
 
 - GitHub **username**.
 - GitHub **personal access token**. This can be created by going to *Settings → Developer Settings → Personal access tokens*, *Generate new token*. We only need the following scopes:
-  * **public_repo** (to create GitHub issues/comments for the user)
-  * **notifications** (to disable notifications for imported issues/comments)
+  * **public_repo** (required, used to create GitHub issues/comments for the user)
+  * **notifications** (optional, used to disable notifications for imported issues/comments)
 
 ![](https://i.imgur.com/nKPf2PN.png)
 ![](https://i.imgur.com/wzIjaFP.png)
