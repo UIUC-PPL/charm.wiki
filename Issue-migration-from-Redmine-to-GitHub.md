@@ -11,7 +11,7 @@ For a full migration of each user's issues, we need the following information:
   * **public_repo** (to create GitHub issues/comments for the user)
   * **notifications** (to disable notifications for imported issues/comments)
 
-![](https://i.imgur.com/inVP791.ong)
+![](https://i.imgur.com/nKPf2PN.png)
 ![](https://i.imgur.com/wzIjaFP.png)
 
 Partial migrations are also possible, with the following restrictions:
