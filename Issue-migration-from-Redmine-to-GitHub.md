@@ -7,7 +7,7 @@ We are migrating Charm++'s Redmine issues (https://charm.cs.illinois.edu/redmine
 For a full migration of each user's issues, we need the following information:
 
 - GitHub **username**.
-- GitHub **personal access token**. This can be created by going to *Settings → Developer Settings → Personal access tokens*, *Generate new token*. We need the following scopes:
+- GitHub **personal access token**. This can be created by going to *Settings → Developer Settings → Personal access tokens*, *Generate new token*. We only need the following scopes:
   * **public_repo** (to create GitHub issues/comments for the user)
   * **notifications** (to disable notifications for imported issues/comments)
 
