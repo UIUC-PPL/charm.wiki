@@ -20,7 +20,7 @@ We need the **GitHub username** for this type of migration.
 Issues and comments will be created as the *pplimport* user, but will have the real name (from Redmine) as text in the body of the issue/comment. See https://github.com/UIUC-PPL/charmtest/issues/1940 as an example. We do not need additional information from the user.
 
 Note that the migration is a one-time event and it is difficult to later change user names etc. in GitHub.
-For users that do not choose a migration type, we will migrate with option (3) above.
+For users that do not choose a migration type, we will migrate with option (2) above.
 
 ## What will be migrated
 
