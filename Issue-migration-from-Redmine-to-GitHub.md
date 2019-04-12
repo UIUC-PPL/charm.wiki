@@ -42,8 +42,6 @@ For users that do not choose a migration type, we will migrate with option (2) a
 - % done
 - Start date
 - Due date
-
-#### to check:
 - Priority
 - Attachments
 
