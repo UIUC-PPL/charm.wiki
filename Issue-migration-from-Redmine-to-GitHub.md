@@ -35,6 +35,7 @@ For users that do not choose a migration type, we will migrate with option (2) a
 - Assignees
 - Milestones (6.9.0, ...)
 - Status (Open, Merged, ...)
+- Category (AMPI, ...): will be converted to label
 
 #### not migrated:
 - Status changes (only most recent status will be reflected)
@@ -43,7 +44,6 @@ For users that do not choose a migration type, we will migrate with option (2) a
 - Due date
 
 #### to check:
-- Category (AMPI, ...); maybe convert into project feature of GitHub
 - Priority
 - Attachments
 
