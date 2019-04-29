@@ -1,9 +1,54 @@
-# Creating a new pull request
+## Creating a new pull request
 
-# Updating a pull request
+1. Create a new branch for your pull request
 
-# Merging a pull request
+    ``` bash
+    $ git branch featureX
+    $ git checkout featureX
+    ```
 
-# Reviewing
+2. Commit your changes
 
-# Travis integration
+    ``` bash
+    $ git commit
+    ```
+3. Push your changes
+
+    ``` bash
+    $ git push
+    ```
+    
+   N.B.: If you do not have write privileges to this repository, you can push the change to your fork as well.
+
+4. Create pull request:
+
+https://github.com/UIUC-PPL/charm/pulls
+
+## Updating a pull request
+
+Commit to the same local branch and push that branch:
+
+``` bash
+$ git commit
+$ git push
+```
+
+## Merging a pull request
+
+We support two ways of merging a pull request: **squash and merge** and **rebase and merge**. We do not enable merge commits to keep the history simpler.
+
+### Squash and merge
+
+Squash all commits into one commit and merge it to the main branch. This is the preferred option for small changes.
+
+### Rebase and merge
+
+Rebase all commits to top of the main branch and merge all commits. This is the preferred option for larger changes.
+
+## Reviewing
+
+Each pull requests needs two approvals and needs to pass the Travis build before merging.
+
+## Travis integration
+
+TODO
