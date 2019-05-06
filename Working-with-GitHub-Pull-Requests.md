@@ -46,7 +46,7 @@ $ git commit
 $ git push
 ```
 
-When changing the history of a branch (e.g., by rebasing it), you might need to force-push it back to the repository (i.e, `git push --force`). Please use this sparingly.
+When changing the history of a branch (e.g., by rebasing the branch, or by amending a commit that is already pushed), you might need to force-push it back to the repository (i.e, `git push --force`). Please use this sparingly.
 
 ## Merging a pull request
 
