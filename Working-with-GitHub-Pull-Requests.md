@@ -42,6 +42,8 @@ $ git commit
 $ git push
 ```
 
+When changing the history of a branch (e.g., by rebasing it), you might need to force-push it back to the repository (i.e, `git push --force`). Please use this sparingly.
+
 ## Merging a pull request
 
 We support two ways of merging a pull request: **squash and merge** and **rebase and merge**. We do not enable merge commits to keep the history simpler. These two options are available directly in the Web interface.
