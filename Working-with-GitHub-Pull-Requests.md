@@ -14,7 +14,7 @@ most operations will be similar to Gerrit.
     # Edit files
     ```
 
-2. Commit your changes
+2. Commit your changes to the new branch
 
     ``` bash
     $ git commit
@@ -25,7 +25,7 @@ most operations will be similar to Gerrit.
     $ git push
     ```
     
-   N.B.: If you do not have write privileges to this repository, you can push the change to your fork as well.
+   N.B.: If you do not have write privileges to this repository, you can push the change to your fork instead.
 
 4. Create pull request:
 
