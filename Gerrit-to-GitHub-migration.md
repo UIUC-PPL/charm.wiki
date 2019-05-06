@@ -11,7 +11,7 @@ The following steps will be taken:
 About 200 open (i.e., not merged or abandoned) changesets will be migrated.
 The pull requests will be created to the `master` branch. Pull requests will be created as the user that created the changeset on Gerrit, as long as we have the GitHub username and token (as pplimport otherwise), similar to the issue migration from Redmine. We can reuse the previous tokens, no need to send us new information. After migration, the Charm++ Gerrit will remain online in read-only mode for some time.
 
-Note that only the changesets will be migrated, **not** the comments or reviews on Gerrit.
+Note that only the changesets will be migrated, **not** the comments or reviews on Gerrit. Migrated pull requests will have a link back to Gerrit.
 
 Things that you could do:
 - Please familiarize yourself with how pull requests work. Pull requests use a branch granularity instead of the commit granularity that Gerrit uses. Apart from this difference, most concepts are very similar between pull requests and changesets. I wrote a brief overview of how pull requests work here: https://github.com/UIUC-PPL/charm/wiki/Working-with-GitHub-Pull-Requests
