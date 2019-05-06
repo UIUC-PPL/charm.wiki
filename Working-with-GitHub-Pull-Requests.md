@@ -8,6 +8,7 @@ most operations will be similar to Gerrit.
 1. Create a new branch for your pull request
 
     ``` bash
+    $ cd charm
     $ git branch featureX
     $ git checkout featureX
     # Edit files
