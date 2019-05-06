@@ -10,6 +10,7 @@ most operations will be similar to Gerrit.
     ``` bash
     $ git branch featureX
     $ git checkout featureX
+    # Edit files
     ```
 
 2. Commit your changes
