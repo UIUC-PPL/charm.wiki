@@ -73,9 +73,10 @@ Each pull requests needs two approvals and needs to pass the Travis build before
 We use Travis for testing that each pull request builds correctly. Currently, the following configurations are tested:
 - Linux (Ubuntu Xenial 16.04) with Netlrts.
 - Linux (Ubuntu Xenial 16.04) with Netlrts and smp.
+- Linux (Ubuntu Xenial 16.04) with MPI.
 - Darwin with Netlrts.
 
-We are planning to add more configurations to Travis, including a Windows build and an MPI build. 
+We are planning to add more configurations to Travis, including a Windows build.
 Each VM has two SMP cores. Each build takes about 20 minutes to complete, and up to 5 builds can run in parallel.
 
 ## Tools
