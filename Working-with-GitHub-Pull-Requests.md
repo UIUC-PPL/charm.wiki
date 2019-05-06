@@ -44,11 +44,13 @@ We support two ways of merging a pull request: **squash and merge** and **rebase
 
 ### Squash and merge
 
-Squash all commits into one commit and merge it to the main branch. This is the preferred option for small changes.
+Squash all commits into one commit and merge it to the main branch. This is the preferred option, especially for small changes, and mirrors how we used Gerrit.
 
 ### Rebase and merge
 
 Rebase all commits to top of the main branch and merge all commits. This is the preferred option for larger changes, for example, by having separate commits for the implementation of a feature and its documentation
+
+Other possibilities (such as squashing only some commits and then merging multiple commits into `master`) are not directly supported by the GitHub's Web UI, but can be done manually on the command line (these might need to be force pushed to a branch).
 
 ### 
 
@@ -65,3 +67,15 @@ We use Travis for testing that each pull request builds correctly. Currently, th
 
 We are planning to add more configurations to Travis, including a Windows build and an MPI build. 
 Each VM has two SMP cores. Each build takes about 20 minutes to complete, and up to 5 builds can run in parallel.
+
+## Tools
+
+Some tools help to simplify various aspects of working with GitHub:
+
+### Command line:
+- https://hub.github.com/
+
+### GUI
+- Fork
+- GitHub Desktop
+- Sublime Merge
