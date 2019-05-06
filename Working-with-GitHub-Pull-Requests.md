@@ -1,3 +1,8 @@
+The main difference between Gerrit changesets and
+GitHub pull requests is that changesets are based on single commits,
+while pull requests are based on branches. When considering this difference,
+most operations will be similar to Gerrit.
+
 ## Creating a new pull request
 
 1. Create a new branch for your pull request
@@ -43,7 +48,9 @@ Squash all commits into one commit and merge it to the main branch. This is the 
 
 ### Rebase and merge
 
-Rebase all commits to top of the main branch and merge all commits. This is the preferred option for larger changes.
+Rebase all commits to top of the main branch and merge all commits. This is the preferred option for larger changes, for example, by having separate commits for the implementation of a feature and its documentation
+
+### 
 
 ## Reviewing
 
