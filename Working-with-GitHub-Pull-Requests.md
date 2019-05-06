@@ -44,7 +44,7 @@ $ git push
 
 ## Merging a pull request
 
-We support two ways of merging a pull request: **squash and merge** and **rebase and merge**. We do not enable merge commits to keep the history simpler.
+We support two ways of merging a pull request: **squash and merge** and **rebase and merge**. We do not enable merge commits to keep the history simpler. These two options are available directly in the Web interface.
 
 ### Squash and merge
 
