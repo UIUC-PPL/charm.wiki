@@ -29,7 +29,7 @@ most operations will be similar to Gerrit.
 
 4. Create pull request:
 
-https://github.com/UIUC-PPL/charm/pulls
+    https://github.com/UIUC-PPL/charm/pulls
 
 ## Updating a pull request
 
