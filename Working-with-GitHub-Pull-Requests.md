@@ -31,7 +31,11 @@ most operations will be similar to Gerrit.
 
     https://github.com/UIUC-PPL/charm/pulls
 
-5. After the pull request has been merged, you can delete the branch (locally and remotely)
+5. After the pull request has been merged, you can delete the branch (locally and remotely):
+
+    ```bash
+    $ git branch -d featureX     # delete branch locally
+    $ git push --delete featureX # delete it remotely; or delete in web interface
 
 ## Updating a pull request
 
