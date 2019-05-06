@@ -31,6 +31,8 @@ most operations will be similar to Gerrit.
 
     https://github.com/UIUC-PPL/charm/pulls
 
+5. After the pull request has been merged, you can delete the branch (locally and remotely)
+
 ## Updating a pull request
 
 Commit to the same local branch and push that branch:
