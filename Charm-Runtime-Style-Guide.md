@@ -1,6 +1,6 @@
 ### Style guide for implementing Converse/Charm++
 
-In terms of indentation GeoSoft is basically indistinguishable from the [Google Style guide](https://google.github.io/styleguide/cppguide.html).  There are a bunch of things specific to google in their guide that make using that as  base spec overly distracting.  Additionally, the google style for member variables uses underscores instead of the capitalization scheme.  The existing Charm runtime code base is much more heavily camel-case, so this would be a rather extreme change.  The existing charm base a weird mix of capitalization with quasi arbitrary use of underscores in some places and some variables with both.  I advocate a more standard capitalization approach going forward and don't see much benefit to rewriting a lot of old code solely for the purpose of style compliance.
+In terms of indentation [GeoSoft](http://geosoft.no/development/cppstyle.html) is basically indistinguishable from the [Google Style guide](https://google.github.io/styleguide/cppguide.html).  There are a bunch of things specific to google in their guide that make using that as  base spec overly distracting.  Additionally, the google style for member variables uses underscores instead of the capitalization scheme.  The existing Charm runtime code base is much more heavily camel-case, so this would be a rather extreme change.  The existing charm base a weird mix of capitalization with quasi arbitrary use of underscores in some places and some variables with both.  I advocate a more standard capitalization approach going forward and don't see much benefit to rewriting a lot of old code solely for the purpose of style compliance.
 
 #### Tools
 
@@ -51,8 +51,4 @@ Google doesn't enumerate their rules, so revisions need to be referential agains
 
 [Naming rules](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml?showone=General_Naming_Rules#General_Naming_Rules) The examples use google's ugly underscore scheme that we rejected for variables, otherwise their principles are sound.
 
-[Comments](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml?showone=Comment_Style#Comment_Style) You should use the doxygen style commenting scheme using /// to briefly to describe things and longer form blocks as appropriate.   ck-cp/controlpoints.h is a decent example of this usage.  
-
-
-
-{html-include:http://geosoft.no/development/cppstyle.html}
+[Comments](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml?showone=Comment_Style#Comment_Style) You should use the doxygen style commenting scheme using /// to briefly to describe things and longer form blocks as appropriate.   ck-cp/controlpoints.h is a decent example of this usage.
