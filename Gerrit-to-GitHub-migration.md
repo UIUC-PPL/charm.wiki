@@ -7,10 +7,11 @@ The following steps will be taken:
 2. Rename the `charm` branch to `master` on GitHub.
 3. Migrate changesets to GitHub.
 4. Enable Travis CI builds on GitHub.
+5. Modify autobuild to use GitHub.
 
 About 200 open (i.e., not merged or abandoned) changesets will be migrated.
 
-The pull requests will be created as branches on top of the `master` branch. 
+The pull requests will be created as branches on top of the `master` branch. The branches will be named review/<user>/<changeid>.
 
 Pull requests will be created as the user that created the changeset on Gerrit, as long as we have the GitHub username and token (as pplimport otherwise), similar to the issue migration from Redmine. We can reuse the previous tokens, no need to send us new information. 
 
