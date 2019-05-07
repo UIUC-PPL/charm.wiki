@@ -1,1 +1,1 @@
-Welcome to the charm wiki!
+Welcome to the Charm++ wiki!
