@@ -45,5 +45,4 @@ Possible solutions:
 Possible solutions:
 
 - Continue using PRs, but merge these difficult changesets on gerrit (requires manual sync from github to gerrit before)
-- 
 
