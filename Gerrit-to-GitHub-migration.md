@@ -33,7 +33,9 @@ Things that you could do:
 - The 5 jobs are shared among Charm++ (~20 min build time), Charm4py (~13 min build time) and Projections (~1 min build time)
 
 Possible solutions:
-- Use Travis build stages (only start 1 build, run the others only if that first build succeeds)
+- Use Travis build stages
+  - only start 1 build in first stage, run the others only if that first build succeeds
+  - or, only build Charm++ in the first stage, run tests only after all builds succeed
 - Continue using Jenkins for Linux builds, use Travis only for a Darwin/Windows build
 
 #### In case (some) pull requests are not usable
@@ -43,4 +45,5 @@ Possible solutions:
 Possible solutions:
 
 - Continue using PRs, but merge these difficult changesets on gerrit (requires manual sync from github to gerrit before)
+- 
 
