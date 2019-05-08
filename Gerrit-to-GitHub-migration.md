@@ -37,6 +37,7 @@ Possible solutions:
   - only start 1 build in first stage, run the others only if that first build succeeds
   - or, only build Charm++ in the first stage, run tests only after all builds succeed
 - Continue using Jenkins for Linux builds, use Travis only for a Darwin/Windows build
+- "Merge" some of the builds, e.g. test linux-netlrts smp and non-smp in the same VM, one after the other
 
 #### In case (some) pull requests are not usable
 
@@ -46,3 +47,7 @@ Possible solutions:
 
 - Continue using PRs, but merge these difficult changesets on gerrit (requires manual sync from github to gerrit before)
 
+
+### TODOs
+
+- Add testing with NAMD, Changa, ...
