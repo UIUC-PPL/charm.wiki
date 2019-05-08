@@ -3,9 +3,9 @@
 We will migrate the remaining Gerrit changesets as GitHub pull requests and will use GitHub pull requests for future changes to Charm++. We plan to do the migration on Wednesday, May 8.
 
 The following steps will be taken:
-1. Set the Charm++ Gerrit to readonly.
-2. Rename the `charm` branch to `master` on GitHub.
-3. Migrate changesets to GitHub.
+1. ~~Set the Charm++ Gerrit to readonly.~~ (done)
+2. ~~Rename the `charm` branch to `master` on GitHub.~~ (done)
+3. ~~Migrate changesets to GitHub.~~ (done)
 4. ~~Enable Travis CI builds on GitHub.~~ (done)
 5. ~~Modify autobuild to use GitHub.~~ (done)
 6. Change links in the manual and website.
