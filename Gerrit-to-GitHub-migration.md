@@ -24,3 +24,23 @@ Things that you could do:
 - Please familiarize yourself with how pull requests work. Pull requests use a branch granularity instead of the commit granularity that Gerrit uses. Apart from this difference, most concepts are very similar between pull requests and changesets. I wrote a brief overview of how pull requests work here: https://github.com/UIUC-PPL/charm/wiki/Working-with-GitHub-Pull-Requests
 - We have already migrated the Gerrit changesets of Projections to GitHub (https://github.com/UIUC-PPL/projections). A test import of Charm++ Gerrit can be found here: https://github.com/UIUC-PPL/charm-test
 - Please merge or abandon changes, if possible. This will reduce the number of changes that have to be transferred.
+
+### Contingency plans
+
+#### In case Travis is not usable
+
+- We only have max. 5 parallel jobs, but Jenkins runs on 7 machines currently
+- The 5 jobs are shared among Charm++ (~20 min build time), Charm4py (~13 min build time) and Projections (~1 min build time)
+
+Possible solutions:
+- Use Travis build stages (only start 1 build, run the others only if that first build succeeds)
+- Continue using Jenkins for Linux builds, use Travis only for a Darwin/Windows build
+
+#### In case (some) pull requests are not usable
+
+- Potential difficulties with conflict resolutions, dependencies among changesets, ...
+
+Possible solutions:
+
+- Continue using PRs, but merge these difficult changesets on gerrit (requires manual sync from github to gerrit before)
+
