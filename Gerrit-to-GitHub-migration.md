@@ -6,7 +6,7 @@ The following steps will be taken:
 1. Set the Charm++ Gerrit to readonly.
 2. Rename the `charm` branch to `master` on GitHub.
 3. Migrate changesets to GitHub.
-4. Enable Travis CI builds on GitHub.
+4. ~~Enable Travis CI builds on GitHub.~~
 5. ~~Modify autobuild to use GitHub.~~
 6. Change links in the manual and website.
 
