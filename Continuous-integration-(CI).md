@@ -1,29 +1,36 @@
 ## Travis CI
 
-5 concurrent instances, Linux, Mac, Windows.
-Config: `.travis.yml`.
+- 5 concurrent instances
+- Linux, Mac, Windows
+- Config: `.travis.yml`
 
-| Configuration  | Other options |
-| ------------- | ------------- |
-| MPI-Linux SMP  |   |
-| NetLRTS-Darwin  |   |
+| OS | Network  | Other options | 
+| --- | --- | --- |
+| Linux | MPI | SMP   |
+| Darwin | NetLRTS  |   |
 
 ## CircleCI
 
-4 concurrent instances, Linux, Mac.
-Config: `.circleci/config.yml`.
+- 4 concurrent instances
+- Linux, Mac
+- Config: `.circleci/config.yml`
 
-| Configuration  | Other options |
-| ------------- | ------------- |
-| NetLRTS-Linux  |   |
-| NetLRTS-Linux SMP  |   |
+| OS | Network  | Other options | 
+| --- | --- | --- |
+| Linux | NetLRTS | |
+| Linux | NetLRTS | SMP   |
 
-## GitHub Ci
+## GitHub CI
 
-20 concurrent instances, Linux, Mac, Windows.
-Config: `.github/workflow/*`
+- 20 concurrent instances
+- Linux, Mac, Windows
+- Config: `.github/workflow/*`
 
-| Configuration  | Other options |
-| ------------- | ------------- |
-| NetLRTS-Linux  |  CMake |
-| NetLRTS-Linux  |  BigSim |
+**Not yet enabled for Charm++.**
+
+Possible configurations:
+
+| OS | Network  | Other options | 
+| --- | --- | --- |
+| Linux | NetLRTS |  CMake |
+| Linux | NetLRTS | BigSim |
