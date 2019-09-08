@@ -1,36 +1,24 @@
-## Travis CI
+This document lists the CI configurations currently used for testing Charm++ pull requests.
 
-- 5 concurrent instances
-- Linux, Mac, Windows
-- Config: `.travis.yml`
+| Provider | OS available  | VM size | # free instances | Config file |
+| :--- | :--- | :--- | :--- | :--- |
+| **Travis CI** | Linux, Darwin, Windows | 2 SMT cores | 5 | `.travis.yml` |
+| **CircleCI** | Linux, Darwin | 2 SMT cores | 4 | `.circleci/config.yml` |
+| **GitHub CI** (not yet available) | Linux, Darwin, Windows | 2 SMT cores| 20 | `.github/workflow/*.yml` |
 
-| OS | Network  | Other options | 
-| --- | --- | --- |
-| Linux | MPI | SMP   |
-| Darwin | NetLRTS  |   |
+### Active configurations
 
-## CircleCI
+| OS | Network  | Other options | Provider |
+| --- | --- | --- | --- |
+| Linux | NetLRTS | | CircleCI |
+| Linux | NetLRTS | SMP | CircleCI |
+| Linux | MPI | SMP   | Travis CI |
+| Darwin | NetLRTS  |   | Travis CI |
 
-- 4 concurrent instances
-- Linux, Mac
-- Config: `.circleci/config.yml`
+### Configuration wish list
 
-| OS | Network  | Other options | 
-| --- | --- | --- |
-| Linux | NetLRTS | |
-| Linux | NetLRTS | SMP   |
-
-## GitHub CI
-
-- 20 concurrent instances
-- Linux, Mac, Windows
-- Config: `.github/workflow/*`
-
-**Not yet enabled for Charm++.**
-
-Possible configurations:
-
-| OS | Network  | Other options | 
-| --- | --- | --- |
-| Linux | NetLRTS |  CMake |
-| Linux | NetLRTS | BigSim |
+| OS | Network  | Other options | Notes |
+| --- | --- | --- | --- |
+| Linux | NetLRTS |  CMake | |
+| Linux | NetLRTS | BigSim | |
+| Windows | | | Almost possible on Travis (missing autotools). |
