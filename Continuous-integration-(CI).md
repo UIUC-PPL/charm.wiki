@@ -2,7 +2,7 @@ This document lists the CI configurations currently used for testing Charm++ pul
 
 ### Providers
 
-| Provider | OS available  | VM size | # free instances | Config file |
+| Provider | OS available  | VM size | # instances | Config file |
 | :--- | :--- | :--- | :--- | :--- |
 | **Travis CI** | Linux, Darwin, Windows | 2 SMT cores | 5 | `.travis.yml` |
 | **CircleCI** | Linux, Darwin | 2 SMT cores | 4 | `.circleci/config.yml` |
