@@ -1,5 +1,7 @@
 This document lists the CI configurations currently used for testing Charm++ pull requests.
 
+### Providers
+
 | Provider | OS available  | VM size | # free instances | Config file |
 | :--- | :--- | :--- | :--- | :--- |
 | **Travis CI** | Linux, Darwin, Windows | 2 SMT cores | 5 | `.travis.yml` |
