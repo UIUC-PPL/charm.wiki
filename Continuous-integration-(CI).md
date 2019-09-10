@@ -4,7 +4,7 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | :--- | :--- | :--- | :--- | :--- |
 | **Travis CI** | Linux, Darwin, Windows | 2 SMT cores | 5 | `.travis.yml` |
 | **CircleCI** | Linux, Darwin | 2 SMT cores | 4 | `.circleci/config.yml` |
-| **GitHub CI** (not yet available) | Linux, Darwin, Windows | 2 SMT cores| 20 | `.github/workflow/*.yml` |
+| **GitHub CI** | Linux, Darwin, Windows | 2 SMT cores| 20 | `.github/workflow/*.yml` |
 
 ### Active configurations
 
