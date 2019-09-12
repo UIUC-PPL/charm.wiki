@@ -24,3 +24,7 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | --- | --- | --- | --- |
 | Linux | NetLRTS |  CMake | |
 | Windows | | | Almost possible on Travis (missing autotools). |
+| "-tracemode projections" and other tracemodes |
+| Randomized queues |
+| syncft |
+| Record/Replay |
