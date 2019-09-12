@@ -16,11 +16,11 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | Linux | NetLRTS | SMP | CircleCI |
 | Linux | MPI | SMP   | Travis CI |
 | Darwin | NetLRTS  |   | Travis CI |
+| Linux | NetLRTS | BigSim | GitHub CI|
 
 ### Configuration wish list
 
 | OS | Network  | Other options | Notes |
 | --- | --- | --- | --- |
 | Linux | NetLRTS |  CMake | |
-| Linux | NetLRTS | BigSim | |
 | Windows | | | Almost possible on Travis (missing autotools). |
