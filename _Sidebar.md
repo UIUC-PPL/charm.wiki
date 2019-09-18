@@ -1,3 +1,5 @@
+- [Home](https://github.com/UIUC-PPL/charm/wiki/Home)
+
 ### Users
 
 - [Quickstart](https://github.com/UIUC-PPL/charm/wiki/.Quickstart)
