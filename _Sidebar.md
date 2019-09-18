@@ -5,7 +5,7 @@
 
 ### Developers
 
-- [Charm++ Runtime Style Guide](https://github.com/UIUC-PPL/charm/wiki/Charm-Runtime-Style-Guide)
+- [Runtime Style Guide](https://github.com/UIUC-PPL/charm/wiki/Charm-Runtime-Style-Guide)
 - [Continuous Integration](https://github.com/UIUC-PPL/charm/wiki/Continuous-integration-(CI))
-- [Working with GitHub Pull Requests](https://github.com/UIUC-PPL/charm/wiki/Working-with-Pull-Requests)
-- [Building the Charm++ manual](https://github.com/UIUC-PPL/charm/wiki/Building-the-rst-manual)
+- [Working with Pull Requests](https://github.com/UIUC-PPL/charm/wiki/Working-with-Pull-Requests)
+- [Building the manual](https://github.com/UIUC-PPL/charm/wiki/Building-the-rst-manual)
