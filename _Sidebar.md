@@ -1,4 +1,6 @@
-- [Home](https://github.com/UIUC-PPL/charm/wiki/Home)
+## Charm++ wiki
+
+[Home](https://github.com/UIUC-PPL/charm/wiki/Home)
 
 ### Users
 
