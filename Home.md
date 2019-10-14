@@ -1,6 +1,6 @@
 Welcome to the Charm++ wiki! This wiki contains information about developing Charm++ applications as well as Charm++ itself.
 
-## Introduction
+## Information for Charm++ users
 
 - [Charm++ Quickstart](https://github.com/UIUC-PPL/charm/wiki/.Quickstart) - read this first if you are new to Charm++.
 - [Charm++ Documentation](https://charm.readthedocs.io/) - the Charm++ manual.
