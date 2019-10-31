@@ -13,7 +13,7 @@ CDash requires the CTest framework for submission of test results. The above pat
 
 The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually or via cron). It clones, builds, and tests Charm++, and submits the results to the CDash dashboard. 
 
-To choose a build configuration (build name, branch to test, machine layer etc.), please modify the variables at the top of `run_autobuild.sh`.
+To choose a build configuration (build name, branch to test, machine layer etc.), please modify the variables at the top of `run_autobuild.sh`. Before the above PR is merged, the tested branch needs to be `cdash`.
 
 ### Manual tests
 
