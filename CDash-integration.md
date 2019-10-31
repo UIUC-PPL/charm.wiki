@@ -13,3 +13,15 @@ The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually
 ```
 
 To run on other machines, please modify the variables at the top of `run_autobuild.sh`.
+
+To run a manual test, you can use the following commands:
+
+```bash
+$ wget https://raw.githubusercontent.com/UIUC-PPL/charm/ae01855b8081ddb0be5befd8fae8d9aaa093f823/cdash/run_autobuild.sh
+
+# Edit top of run_autobuild.sh
+
+$ ./run_autobuild.sh
+```
+
+This will clone, build, and test Charm++, and upload the results to CDash.
