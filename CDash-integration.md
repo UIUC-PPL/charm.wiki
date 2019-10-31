@@ -1,3 +1,5 @@
+## Overview
+
 CDash (https://cdash.org), from the same developers as CMake and CTest, is a potential alternative for our autobuild system (https://github.com/UIUC-PPL/autobuild). Some reasons for the switch are mentioned in [#2571](https://github.com/UIUC-PPL/charm/issues/2571).
 
 A proof-of-concept implementation is in [#2587](https://github.com/UIUC-PPL/charm/pull/2587), with the build results shown on the hosted CDash dashboard: [Charm++ CDash](https://my.cdash.org/index.php?project=Charm%2B%2B).
@@ -6,13 +8,14 @@ In contrast to autobuild, CDash works by pushing the results from regular (e.g. 
 
 CDash requires the CTest framework for submission of test results. The above patch works around that by wrapping our existing test system in CTest, creating 3 CTest tests, `tests/`, `examples/`, and `benchmarks/`. These tests can be regenerated with the `cdash/generate_ctest.py` script.
 
-The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually or via cron). It clones the Charm++ repo, builds and tests a configured Charm++ configuration, and submits the results to CDash. As an example, to run a nightly autobuild on Quartz, the following crontab entry can be used:
 
-```
-5 0 * * * srun -n 1 -c 8 -p pdebug run_autobuild.sh > /dev/null 2>&1
-```
+## Running a build
 
-To run on other machines, please modify the variables at the top of `run_autobuild.sh`.
+The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually or via cron). It clones, builds, and tests Charm++, and submits the results to the CDash dashboard. 
+
+To choose a build configuration (build name, branch to test, machine layer etc.), please modify the variables at the top of `run_autobuild.sh`.
+
+### Manual tests
 
 To run a manual test, you can use the following commands:
 
@@ -24,4 +27,10 @@ $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/ae01855b8081ddb0be5befd8
 $ ./run_autobuild.sh
 ```
 
-This will clone, build, and test Charm++, and upload the results to CDash.
+### Nightly tests
+
+To run a nightly autobuild on Quartz, the following crontab entry can be used:
+
+```
+5 0 * * * srun -n 1 -c 8 -p pdebug run_autobuild.sh > /dev/null 2>&1
+```
