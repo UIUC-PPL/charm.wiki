@@ -11,3 +11,5 @@ The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually
 ```
 5 0 * * * srun -n 1 -c 8 -p pdebug run_autobuild.sh > /dev/null 2>&1
 ```
+
+To run on other machines, please modify the variables at the top of `run_autobuild.sh`.
