@@ -5,3 +5,9 @@ A proof-of-concept implementation is in [#2587](https://github.com/UIUC-PPL/char
 In contrast to autobuild, CDash works by pushing the results from regular (e.g. nightly) or occasional tests to the dashboard. These tests have to be started on the machine where they are intended to run, either manually or through cron.
 
 CDash requires the CTest framework for submission of test results. The above patch works around that by wrapping our existing test system in CTest, creating 3 CTest tests, `tests/`, `examples/`, and `benchmarks/`. These tests can be regenerated with the `cdash/generate_ctest.py` script.
+
+The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually or via cron). It clones the Charm++ repo, builds and tests a configured Charm++ configuration, and submits the results to CDash. As an example, to run a nightly autobuild on Quartz, the following crontab entry can be used:
+
+```
+5 0 * * * srun -n 1 -c 8 -p pdebug charm_cdash/cdash/runautobuild.sh > /dev/null 2>&1
+```
