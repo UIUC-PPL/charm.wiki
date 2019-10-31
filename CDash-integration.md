@@ -9,5 +9,5 @@ CDash requires the CTest framework for submission of test results. The above pat
 The `cdash/run_autobuild.sh` script is a frontend to run a single test (manually or via cron). It clones the Charm++ repo, builds and tests a configured Charm++ configuration, and submits the results to CDash. As an example, to run a nightly autobuild on Quartz, the following crontab entry can be used:
 
 ```
-5 0 * * * srun -n 1 -c 8 -p pdebug charm_cdash/cdash/runautobuild.sh > /dev/null 2>&1
+5 0 * * * srun -n 1 -c 8 -p pdebug run_autobuild.sh > /dev/null 2>&1
 ```
