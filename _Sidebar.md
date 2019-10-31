@@ -13,3 +13,4 @@
 - [Continuous Integration](https://github.com/UIUC-PPL/charm/wiki/Continuous-integration-(CI))
 - [Working with Pull Requests](https://github.com/UIUC-PPL/charm/wiki/Working-with-Pull-Requests)
 - [Building the manual](https://github.com/UIUC-PPL/charm/wiki/Building-the-rst-manual)
+- [CDash integration](https://github.com/UIUC-PPL/charm/wiki/CDash-integration)
