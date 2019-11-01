@@ -22,15 +22,20 @@ To run a manual test, you can use the following commands:
 ```bash
 $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/ae01855b8081ddb0be5befd8fae8d9aaa093f823/cdash/run_autobuild.sh
 
-# Edit top of run_autobuild.sh
+# Edit top of run_autobuild.sh:
+# The variables AUTOBUILD_MACHINE_NAME and AUTOBUILD_BUILD_NAME *must* be modified.
+# AUTOBUILD_BRANCH needs to be 'cdash' until the PR is merged. Feel free to modify AUTOBUILD_BUILD_COMMAND.
 
 $ ./run_autobuild.sh
 ```
 
 ### Nightly tests
 
-To run a nightly autobuild on Quartz, the following crontab entry can be used:
+To run a nightly autobuild on Quartz, the following crontab entry can be used (edit your crontab file with `crontab -e`):
 
 ```
 5 0 * * * srun -n 1 -c 8 -p pdebug run_autobuild.sh > /dev/null 2>&1
 ```
+
+This crontab entry runs a build at five minutes past midnight each day.
+Make sure to allocate a compute node in the crontab entry (`srun` in the above example)! 
