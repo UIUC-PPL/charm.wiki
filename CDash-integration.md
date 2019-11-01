@@ -40,4 +40,4 @@ To run a nightly autobuild on Quartz, the following crontab entry can be used (e
 ```
 
 This crontab entry runs a build at five minutes past midnight each day.
-Make sure to allocate a compute node in the crontab entry (`srun` in the above example)! 
+**Make sure to allocate a compute node in the crontab entry (`srun` in the above example)!**
