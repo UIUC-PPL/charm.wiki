@@ -24,7 +24,8 @@ $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/ae01855b8081ddb0be5befd8
 
 # Edit top of run_autobuild.sh:
 # The variables AUTOBUILD_MACHINE_NAME and AUTOBUILD_BUILD_NAME *must* be modified.
-# AUTOBUILD_BRANCH needs to be 'cdash' until the PR is merged. Feel free to modify AUTOBUILD_BUILD_COMMAND.
+# AUTOBUILD_BRANCH needs to be 'cdash' until the PR is merged.
+# Feel free to modify AUTOBUILD_BUILD_COMMAND.
 
 $ ./run_autobuild.sh
 ```
