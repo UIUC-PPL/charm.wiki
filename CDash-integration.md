@@ -20,7 +20,7 @@ To choose a build configuration (build name, branch to test, machine layer etc.)
 To run a manual test, you can use the following commands:
 
 ```bash
-$ wget https://raw.githubusercontent.com/UIUC-PPL/charm/ae01855b8081ddb0be5befd8fae8d9aaa093f823/cdash/run_autobuild.sh
+$ wget https://github.com/UIUC-PPL/charm/blob/cdash/cdash/run_autobuild.sh
 
 $ vim run_autobuild.sh
 # Edit top of run_autobuild.sh:
