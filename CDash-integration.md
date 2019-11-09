@@ -21,6 +21,7 @@ To run a manual test, you can use the following commands:
 
 ```bash
 $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/cdash/cdash/run_autobuild.sh
+$ chmod a+x run_autobuild.sh
 
 # Set build options:
 $ export AUTOBUILD_MACHINE_NAME="machineA" # default: hostname
