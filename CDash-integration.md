@@ -22,12 +22,13 @@ To run a manual test, you can use the following commands:
 ```bash
 $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/cdash/cdash/run_autobuild.sh
 
-$ vim run_autobuild.sh
-# Edit top of run_autobuild.sh:
-# The variables AUTOBUILD_MACHINE_NAME and AUTOBUILD_BUILD_NAME *must* be modified.
-# AUTOBUILD_BRANCH needs to be 'cdash' until the PR is merged.
-# Feel free to modify AUTOBUILD_BUILD_COMMAND.
+# Set build options:
+$ export AUTOBUILD_MACHINE_NAME="machineA" # default: hostname
+$ export AUTOBUILD_BUILD_NAME="netlrts-darwin-x86_64" # default: netlrts-linux-x86_64
+$ export AUTOBUILD_BRANCH="cdash" # needs to be cdash until PR is merged
+$ export AUTOBUILD_BUILD_COMMAND="./build ..." # optional
 
+# Run build
 $ ./run_autobuild.sh
 ```
 
