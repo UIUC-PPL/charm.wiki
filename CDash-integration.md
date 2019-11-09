@@ -25,7 +25,7 @@ $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/cdash/cdash/run_autobuil
 $ chmod a+x run_autobuild.sh
 
 # Set build options:
-$ export AUTOBUILD_MACHINE_NAME="machineA" # default: hostname
+$ export AUTOBUILD_MACHINE_NAME="machineA" # default: $(hostname)
 $ export AUTOBUILD_BUILD_NAME="netlrts-darwin-x86_64" # default: netlrts-linux-x86_64
 $ export AUTOBUILD_BRANCH="cdash" # needs to be cdash until PR is merged
 $ export AUTOBUILD_BUILD_COMMAND="./build ..." # optional
