@@ -36,7 +36,8 @@ $ ./run_autobuild.sh
 To run a nightly autobuild on Quartz, the following crontab entry can be used (edit your crontab file with `crontab -e`):
 
 ```
-5 0 * * * srun -n 1 -c 8 run_autobuild.sh > /dev/null 2>&1
+LC_ALL=en_US.UTF-8
+5 0 * * * AUTOBUILD_BUILD_NAME="netlrts-linux-x86_64 smp" srun -n 1 -c 8 ~/run_autobuild.sh > /dev/null 2>&1
 ```
 
 This crontab entry runs a build at five minutes past midnight each day.
