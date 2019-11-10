@@ -24,7 +24,7 @@ To run a manual test, you can use the following commands:
 $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/cdash/cdash/run_autobuild.sh
 $ chmod a+x run_autobuild.sh
 
-# Set build options:
+# Set build options
 $ export AUTOBUILD_MACHINE_NAME="machineA" # default: $(hostname)
 $ export AUTOBUILD_BUILD_NAME="netlrts-darwin-x86_64" # default: netlrts-linux-x86_64
 $ export AUTOBUILD_BRANCH="cdash" # optional, needs to be cdash until PR is merged
