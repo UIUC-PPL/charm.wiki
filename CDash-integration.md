@@ -17,7 +17,7 @@ To choose a build configuration (build name, branch to test, machine layer etc.)
 
 ### Manual tests
 
-To run a manual test, you can use the following commands:
+To run a single, manual test, you can use the following commands:
 
 ```bash
 # Download autobuild script
