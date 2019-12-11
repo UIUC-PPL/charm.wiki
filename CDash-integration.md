@@ -38,7 +38,7 @@ $ ./run_autobuild.sh
 
 ### Nightly tests
 
-To run a nightly autobuild on Quartz, the following crontab entry can be used (edit your crontab file with `crontab -e`):
+To run a nightly autobuild, the following crontab entry can be used (edit your crontab file with `crontab -e`):
 
 ```
 LC_ALL=en_US.UTF-8
