@@ -128,8 +128,6 @@ Figures
 Tables
 ------
 
-Code:
-
 ::
 
   .. table:: Table caption goes here.
@@ -143,18 +141,6 @@ Code:
      solverIn[8]   3-10                 Solver-specific input parameters.
      ============= ==================== ========================================================
 
-Rendered as:
-
-.. table:: Table caption goes here.
-     :name: tableref
-
-     ============= ==================== ========================================================
-     C Field Name  Fortran Field Offset Use
-     ============= ==================== ========================================================
-     maxResidual   1                    If nonzero, termination criteria: magnitude of residual.
-     maxIterations 2                    If nonzero, termination criteria: number of iterations.
-     solverIn[8]   3-10                 Solver-specific input parameters.
-     ============= ==================== ========================================================
 
 References
 ----------
@@ -166,11 +152,11 @@ Labels to refer to tables and figures are created by the ``:name:`` property abo
 Create labels for sections like this:
 
 ::
-  \.. _my-label:
+
+  .. _my-label:
 
   Section ABCD
-
-  \===========
+  ============
 
 Section ABCD can now be referenced with ``my-label`` (note the missing ``_`` and ``:`` in the reference).
 
