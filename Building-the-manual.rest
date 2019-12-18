@@ -1,11 +1,11 @@
-The Charm++ manuals are written in reStructuredText (RST, http://docutils.sourceforge.net/rst.html) and meant to be built with the Sphinx documentation generator (http://www.sphinx-doc.org/), version 2.4.0 or higher. Pre-built versions are available on readthedocs.io (https://charm.readthedocs.io).
+The Charm++ manuals are written in reStructuredText (RST, http://docutils.sourceforge.net/rst.html) and meant to be built with the Sphinx documentation generator (http://www.sphinx-doc.org/). Pre-built versions are available on readthedocs.io (https://charm.readthedocs.io).
 
 This wiki describes how the documentation can be edited and built locally.
 
 Building the manual
 ===================
 
-Sphinx supports building HTML and PDF versions of the manual. For the HTML version, only Sphinx (version 2.4.0 or higher) is required. Creating the PDF manual requires a LaTeX (pdflatex) installation in addition to Sphinx.
+Sphinx supports building HTML and PDF versions of the manual. For the HTML version, only Sphinx is required. Creating the PDF manual requires a LaTeX (pdflatex) installation in addition to Sphinx.
 
 HTML output
 -----------
