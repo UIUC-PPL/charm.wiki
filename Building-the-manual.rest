@@ -5,7 +5,7 @@ This wiki describes how the documentation can be edited and built locally.
 Building the manual
 ===================
 
-Sphinx supports building HTML and PDF versions of the manual. For the HTML version, only Sphinx (version 2.4.0 or higher) is required. Creating the PDF manual also requires pdflatex.
+Sphinx supports building HTML and PDF versions of the manual. For the HTML version, only Sphinx (version 2.4.0 or higher) is required. Creating the PDF manual requires a LaTeX (pdflatex) installation in addition to Sphinx.
 
 HTML output
 -----------
