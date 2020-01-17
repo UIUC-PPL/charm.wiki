@@ -27,10 +27,10 @@ $ chmod a+x run_autobuild.sh
 # Set build options (all are optional, defaults are shown below):
 $ export AUTOBUILD_MACHINE_NAME="$(hostname)"
 $ export AUTOBUILD_BUILD_NAME="netlrts-linux-x86_64"
-$ export AUTOBUILD_BUILD_OPTS="--with-production"
+$ export AUTOBUILD_BUILD_OPTS="-j8 -g --with-production --enable-error-checking"
 $ export AUTOBUILD_BRANCH="master"
 $ export AUTOBUILD_TEST_OPTS="++local"
-$ export AUTOBUILD_BUILD_COMMAND="./build ..."
+$ export AUTOBUILD_BUILD_COMMAND="./build all-test $AUTOBUILD_BUILD_NAME $AUTOBUILD_    BUILD_OPTS"
 
 # Run build
 $ ./run_autobuild.sh
