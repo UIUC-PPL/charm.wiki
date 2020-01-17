@@ -24,7 +24,7 @@ To run a single, manual test, you can use the following commands:
 $ wget https://raw.githubusercontent.com/UIUC-PPL/charm/master/cdash/run_autobuild.sh
 $ chmod a+x run_autobuild.sh
 
-# Set build options (all are optional, defaults are shown below:
+# Set build options (all are optional, defaults are shown below):
 $ export AUTOBUILD_MACHINE_NAME="$(hostname)"
 $ export AUTOBUILD_BUILD_NAME="netlrts-linux-x86_64"
 $ export AUTOBUILD_BUILD_OPTS="--with-production"
