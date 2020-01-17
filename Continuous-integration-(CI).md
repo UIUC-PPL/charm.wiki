@@ -11,7 +11,7 @@ This document lists the CI configurations currently used for testing Charm++ pul
 ### Active configurations
 
 | OS | Network  | Other options | Provider | Notes |
-| --- | --- | --- | --- | --- |
+| :--- | :--- | :--- | :--- | :--- |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | | CircleCI | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | SMP | CircleCI | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | MPI | SMP   | Travis CI | |
