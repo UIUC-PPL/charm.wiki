@@ -12,11 +12,11 @@ This document lists the CI configurations currently used for testing Charm++ pul
 
 | OS | Network  | Other options | Provider | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | | CircleCI | |
-| ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | SMP | CircleCI | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | MPI | SMP   | Travis CI | |
 | ![](https://my.cdash.org/img/platform_mac.png) Darwin | NetLRTS  |   | Travis CI | |
 | ![](https://my.cdash.org/img/platform_windows.png) Windows | NetLRTS | | Travis CI | |
+| ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | | CircleCI | |
+| ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | SMP | CircleCI | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | BigSim | GitHub CI | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | Verbs | SMP | GitHub CI | Build only |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | CMake | GitHub CI | |
