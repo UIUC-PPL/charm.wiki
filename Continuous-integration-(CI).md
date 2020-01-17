@@ -5,7 +5,7 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | Provider | OS | Cores | Instances | Config file(s) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Travis CI** | Linux, Darwin, Windows | 2 | 5 | `.travis.yml` |
-| **CircleCI** | Linux, Darwin | 2 | 4 | `.circleci/config.yml` |
+| **CircleCI** | Linux, Darwin, Windows | 2 | 4 | `.circleci/config.yml` |
 | **GitHub CI** | Linux, Darwin, Windows | 2 | 20 | `.github/workflow/*.yml` |
 
 ### Active configurations
