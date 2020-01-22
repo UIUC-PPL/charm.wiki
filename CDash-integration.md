@@ -1,6 +1,6 @@
 ## Overview
 
-CDash (https://cdash.org), from the same developers as CMake and CTest, is n alternative for our autobuild system (https://github.com/UIUC-PPL/autobuild). Some reasons for the switch are mentioned in issue [#2571](https://github.com/UIUC-PPL/charm/issues/2571).
+CDash (https://cdash.org), from the same developers as CMake and CTest, is an alternative for our autobuild system (https://github.com/UIUC-PPL/autobuild). Some reasons for the switch are mentioned in issue [#2571](https://github.com/UIUC-PPL/charm/issues/2571).
 
 Our CDash dashboard is here: [Charm++ CDash](https://my.cdash.org/index.php?project=Charm%2B%2B).
 
