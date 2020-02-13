@@ -14,4 +14,4 @@
 - [Working with Pull Requests](https://github.com/UIUC-PPL/charm/wiki/Working-with-Pull-Requests)
 - [Building the manual](https://github.com/UIUC-PPL/charm/wiki/Building-the-manual)
 - [CDash integration](https://github.com/UIUC-PPL/charm/wiki/CDash-integration)
-- [Create Charm++ release](https://github.com/UIUC-PPL/charm/wiki/Create-a-new-Charm-release)
+- [Create new Charm++ release](https://github.com/UIUC-PPL/charm/wiki/Create-a-new-Charm-release)
