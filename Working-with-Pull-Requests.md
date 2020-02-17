@@ -23,9 +23,15 @@ most operations will be similar to Gerrit.
 
     ``` bash
     $ git push
+    # alternatively:
+    $ git push origin featureX
     ```
     
-   N.B.: If you do not have write privileges to this repository, you can push the change to your fork instead.
+   If you do not have write privileges to this repository, you can push the change to your fork instead:
+
+    ``` bash
+    $ git push <forked_repo> featureX
+    ```
 
 4. Create pull request:
 
