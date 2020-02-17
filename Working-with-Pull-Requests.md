@@ -54,6 +54,13 @@ $ git push
 
 When changing the history of a branch (e.g., by rebasing the branch, or by amending a commit that is already pushed), you might need to force-push it back to the repository (i.e, `git push --force`). Please use this sparingly.
 
+## Reviewing/CI
+
+Each pull requests needs two approvals and needs to pass the Continuous Integration (CI) tests before merging.
+
+We use Travis CI, CircleCI, and GitHub actions to test each pull request. 
+Please see https://github.com/UIUC-PPL/charm/wiki/Continuous-integration-(CI) for more information.
+
 ## Merging a pull request
 
 We support two ways of merging a pull request: **squash and merge** and **rebase and merge**. We do not enable merge commits to keep the history simpler. These two options are available directly in the Web interface.
@@ -68,29 +75,13 @@ Rebase all commits to top of the main branch and merge all commits. This is the 
 
 Other possibilities (such as squashing only some commits and then merging multiple commits into `master`) are not directly supported by the GitHub's Web UI, but can be done manually on the command line (these might need to be force pushed to a branch).
 
-### 
-
-## Reviewing
-
-Each pull requests needs two approvals and needs to pass the Travis build before merging, similar to the requirements we had before.
-
-## Travis integration
-
-We use Travis for testing that each pull request builds correctly. Currently, the following configurations are tested:
-- Linux (Ubuntu Xenial 16.04) with Netlrts.
-- Linux (Ubuntu Xenial 16.04) with Netlrts and smp.
-- Linux (Ubuntu Xenial 16.04) with MPI.
-- Darwin with Netlrts.
-
-We are planning to add more configurations to Travis, including a Windows build.
-Each VM has two SMP cores. Each build takes about 20 minutes to complete, and up to 5 builds can run in parallel.
-
 ## Tools
 
 Some tools help to simplify various aspects of working with GitHub:
 
 ### Command line:
 - https://hub.github.com/
+- https://github.com/cli/cli
 
 ### GUI
 - Fork
