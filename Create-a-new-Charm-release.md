@@ -1,3 +1,5 @@
+# Before creating a prerelease
+
 - [ ] Check on GitHub to see if bugs targeted for the release version are done. If they aren't, decide if they can be postponed or get after people to fix them.
 
 - [ ] Check that libraries which we distribute with Charm are up to date: 
@@ -11,11 +13,11 @@
 - [ ] Update the Charm++ version number in the configure script, CMakeLists.txt, and Charm++ manual.
 - [ ] Update the list of authors in the README.md.
 
-### Prereleases
+# Prereleases
 
 Release an RC on a branch (branch named charm-X.X.X and tagged vX.X.X-rcX) and ask the application teams to do performance tests.  Give them about a week to respond.  If there are performance regressions or major bugs reported, then fix them before release.
 
-### Release
+# Release
 
 When release is ready, create a tag on the branch (vX.X.X) and do the following:
 
