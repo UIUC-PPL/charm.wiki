@@ -10,7 +10,7 @@
   - [ ] LLVM OpenMP runtime.
 
 - [ ] Add release notes to CHANGES.
-- [ ] Update the Charm++ version number in the configure script, CMakeLists.txt, and Charm++ manual.
+- [ ] Update the Charm++ version number in configure.ac and CMakeLists.txt.
 - [ ] Update the list of authors in the README.md.
 
 # Prereleases
@@ -21,7 +21,7 @@ Release an RC on a branch (branch named charm-X.X.X and tagged vX.X.X-rcX) and a
 
 When release is ready, create a tag on the branch (vX.X.X) and do the following:
 
-- [ ] Add release notes to CHANGES, and update the version numbers in the configure script, CMakeLists.txt, and Charm++ manual.
+- [ ] Add release notes to CHANGES, and update the version numbers in configure.ac and CMakeLists.txt.
 - [ ] Update both webpages with the release tarballs and with news items: https://charm.cs.illinois.edu/download/ and http://charmplusplus.org/download/
 - [ ] The Charm++ wikipedia page also has the current release info, so update it: https://en.wikipedia.org/wiki/Charm%2B%2B
 - [ ] Modify the charm-latest.tar.gz link to point to the new release.
