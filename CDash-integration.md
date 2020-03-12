@@ -47,4 +47,4 @@ LC_ALL=en_US.UTF-8
 
 This crontab entry runs a build at five minutes past midnight each day.
 
-:warning: **Make sure to allocate a compute node in the crontab entry (`srun` in the above example)!**
+:warning: **Make sure to allocate a compute node in the crontab entry (e.g., `srun` in the above example)!** :warning:
