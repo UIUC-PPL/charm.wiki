@@ -20,7 +20,6 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | SMP  | |
 | **GitHub CI:** |
-| ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | BigSim  | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | Verbs | SMP | Build only |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | buildold | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | UCX | | |
