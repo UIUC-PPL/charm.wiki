@@ -22,10 +22,13 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | **GitHub CI:** |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | Verbs | SMP | Build only |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS | buildold | |
+| ![](https://my.cdash.org/img/platform_linux.png) Linux | NetLRTS+CUDA | buildold | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | UCX | | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux | UTH | | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux+ChaNGa | NetLRTS | | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux+NAMD | NetLRTS | | |
+| ![](https://my.cdash.org/img/platform_linux.png) Linux+Charm4Py | NetLRTS | TCP | |
+| ShellSheck | --- | | Tests shell scripts for errors |
 
 ### Configuration wish list
 
