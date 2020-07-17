@@ -28,7 +28,7 @@ This document lists the CI configurations currently used for testing Charm++ pul
 | ![](https://my.cdash.org/img/platform_linux.png) Linux+ChaNGa | NetLRTS | | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux+NAMD | NetLRTS | | |
 | ![](https://my.cdash.org/img/platform_linux.png) Linux+Charm4Py | NetLRTS | TCP | |
-| ![](https://my.cdash.org/img/platform_mac.png) Darwin | Multicore  | -tracemode projections | Also tests Projections.|
+| ![](https://my.cdash.org/img/platform_mac.png) Darwin | Multicore  | Tracing | Also tests Projections.|
 | ShellSheck | --- | | Tests shell scripts for errors |
 
 ### Configuration wish list
