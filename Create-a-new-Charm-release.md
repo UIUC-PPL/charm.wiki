@@ -7,7 +7,8 @@
   - [ ] Boost uFcontext threads
   - [ ] QuickThreads
   - [ ] METIS
-  - [ ] LLVM OpenMP runtime.
+  - [ ] LLVM OpenMP runtime
+  - [ ] nlohmann/json (https://github.com/nlohmann/json)
 
 - [ ] Add release notes to `CHANGES`.
 - [ ] Update the Charm++ version number in `configure.ac` and `CMakeLists.txt`.
