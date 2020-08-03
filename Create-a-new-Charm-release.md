@@ -30,5 +30,5 @@ When release is ready, create a tag on the branch (`vX.X.X`) and do the followin
 - [ ] Update the tar files for Projections & CharmDebug too.
 - [ ] Email charm.cs mailing list announcing the release with the release notes.
 - [ ] Close out the release on GitHub's roadmap, update mainline charm `CHANGES`, `README.md`, etc.
-- [x] Create a new release of the manual on readthedocs.io
-- [x] Update the Spack package.
+- [ ] Create a new release of the manual on readthedocs.io
+- [ ] Update the Spack package.
