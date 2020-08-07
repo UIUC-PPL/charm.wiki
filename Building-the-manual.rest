@@ -109,7 +109,7 @@ Code
          call foo()
          call bar()
 
-  N.B.: As soon as https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788 is merged, we can specify `charmci` as the language for ci-files.
+  `charmci` can also be specified as the language for ci-files, enabled by https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788.
 
 Figures
 -------
@@ -177,7 +177,12 @@ Citations
 Footnotes
 ---------
 
+Syntax highlighting for CI files
+================================
+
+To add a new keyword or update how the syntax in CI files are highlighted, a pull request should be submitted to Pygments (https://github.com/pygments/pygments).
+
 TODOs
------
+=====
 
 - Split each manual into multiple .rst files to simplify searching and editing.
