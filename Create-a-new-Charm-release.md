@@ -24,7 +24,9 @@
 When release is ready, create a tag on the branch (`vX.X.X`) and do the following:
 
 - [ ] Add release notes to `CHANGES`, and update the version numbers in `configure.ac` and `CMakeLists.txt`.
-- [ ] Update both webpages with the release tarballs and with news items: https://charm.cs.illinois.edu/download/ and http://charmplusplus.org/download/
+- [ ] Update both webpages with the release tarballs and with news items: https://charm.cs.illinois.edu/download/,
+https://charm.cs.illinois.edu/news,
+and http://charmplusplus.org/download/ 
 - [ ] The Charm++ wikipedia page also has the current release info, so update it: https://en.wikipedia.org/wiki/Charm%2B%2B
 - [ ] Modify the charm-latest.tar.gz link to point to the new release.
 - [ ] Update the tar files on the web server using `./package_tarball.sh --release`.
