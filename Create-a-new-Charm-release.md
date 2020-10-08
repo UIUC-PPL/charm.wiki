@@ -35,3 +35,4 @@ and http://charmplusplus.org/download/
 - [ ] Close out the release on GitHub's roadmap, update mainline charm `CHANGES`, `README.md`, etc.
 - [ ] Create a new release of the manual on readthedocs.io
 - [ ] Update the Spack package.
+- [ ] Add announcement to https://github.com/UIUC-PPL/charm/discussions
