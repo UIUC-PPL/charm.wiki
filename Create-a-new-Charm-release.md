@@ -18,7 +18,7 @@
 
 # Prereleases
 
-- [ ] For a beta, tag on `master`, for an RC, release on a branch (branch named `charm-X.X.X` and tagged `vX.X.X-rcX`). Ask users and the application teams to do performance tests. Give them about a week to respond. If there are performance regressions or major bugs reported, then fix them before release.
+- [ ] For a beta, tag on `master`, for an RC, tag on a branch (branch named `charm-X.X.X` and tagged `vX.X.X-rcX`). Ask users and the application teams to do performance tests. Give them about a week to respond. If there are performance regressions or major bugs reported, then fix them before release.
 - [ ] Tag the commit on `master` directly after branching as `v{X.X.X + 1}-devel` (e.g. after creating the `charm-6.10.0` branch and tagging the branch with `v6.10.0-rc1`, tag the next commit on `master` as `v6.11.0-devel`). This is required so that the preamble that Charm++ prints and `git describe` on `master` show the current release being worked toward. The new number should indicate the next feature release, not upcoming bugfix releases.
 
 # Release
