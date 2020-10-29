@@ -14,7 +14,7 @@
 
 - [ ] Add release notes to `CHANGES`.
 - [ ] Update the Charm++ version number in `configure.ac` and `CMakeLists.txt`.
-- [ ] Update the list of authors in the `README.md` and in `.zenodo.json`.
+- [ ] Update the list of authors in `README.md`, `.zenodo.json`, and `doc/charm++/manual.rst`
 
 # Prereleases
 
