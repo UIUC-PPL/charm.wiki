@@ -100,7 +100,7 @@ By contrast, the simple Ethernet communication layer, NetLRTS, uses a custom pro
 
 ## Using Virtualization
 
-CharmMPI derives its power from hoisting MPI ranks into user-level threads and scheduling them cooperatively within shared address spaces. By default, the number of ULTs in a job will equal the number of nodes, giving a virtualization ratio of 1, as seen above. You can use the `+vp` parameter to specify the total number of virtualized ranks. For load balancing to be effective, you need at least an 8x virtualization ratio, though 16x is recommended. Here is an example:
+CharmMPI derives its power from hoisting MPI ranks into user-level threads (ULTs) and scheduling them cooperatively within shared address spaces. By default, the number of ULTs in a job will equal the number of nodes, giving a virtualization ratio of 1, as seen above. You can use the `+vp` parameter to specify the total number of virtualized ranks. For load balancing to be effective, you need at least an 8x virtualization ratio, though 16x is recommended. Here is an example:
 
 ```sh
 "$CHARMBIN/charmrun" ./myprogram +n8 +vp64
