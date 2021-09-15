@@ -1,4 +1,4 @@
-**Note**: git tags should be annotated (Use `git tag -a`). Do not use GitHub's release tool to create the tag, do so on the command line and push it first before creating a release on GitHub.
+**Note**: git tags should be annotated (use `git tag -a`). Do not use GitHub's release tool to create the tag, do so on the command line and push it first before creating a release on GitHub.
 
 # Before creating a prerelease
 
@@ -23,7 +23,7 @@
 
 # Release
 
-When release is ready, create a tag on the branch (`vX.X.X`) and do the following:
+When a release is ready, create a tag on the branch (`vX.X.X`) and do the following:
 
 - [ ] Add release notes to `CHANGES`, and update the version numbers in `configure.ac` and `CMakeLists.txt`.
 - [ ] Update both webpages with the release tarballs and with news items: https://charm.cs.illinois.edu/download/,
