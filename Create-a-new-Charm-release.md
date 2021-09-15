@@ -1,4 +1,4 @@
-**Note**: git tags should be annotated (use `git tag -a`). Do not use GitHub's release tool to create the tag, do so on the command line and push it first before creating a release on GitHub.
+⚠️ **Note**: git tags should be annotated (use `git tag -a`). Do not use GitHub's release tool to create the tag, do so on the command line and push it first before creating a release on GitHub.
 
 # Before creating a prerelease
 
