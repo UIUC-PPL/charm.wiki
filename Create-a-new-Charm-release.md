@@ -18,8 +18,8 @@
 
 # Prereleases
 
-- [ ] For a beta, tag on `main`, for an RC, tag on a branch (branch named `charm-X.X.X` and tagged `vX.X.X-rcX`). Ask users and the application teams to do performance tests. Give them about a week to respond. If there are performance regressions or major bugs reported, then fix them before release.
-- [ ] Tag the commit on `main` directly after branching as `v{X.X.X + 1}-devel` (e.g. after creating the `charm-6.10.0` branch and tagging the branch with `v6.10.0-rc1`, tag the next commit on `main` as `v6.11.0-devel`). This is required so that the preamble that Charm++ prints and `git describe` on `main` show the current release being worked toward. The new number should indicate the next feature release, not upcoming bugfix releases.
+- [ ] For a beta, tag on `main`, for an RC, tag on a branch (branch named `charm-X.X` and tagged `vX.X.X-rcX`). Ask users and the application teams to do performance tests. Give them about a week to respond. If there are performance regressions or major bugs reported, then fix them before release.
+- [ ] Tag the commit on `main` directly after branching as `v{X.X.X + 1}-devel` (e.g. after creating the `charm-6.10` branch and tagging the branch with `v6.10.0-rc1`, tag the next commit on `main` as `v6.11.0-devel`). This is required so that the preamble that Charm++ prints and `git describe` on `main` show the current release being worked toward. The new number should indicate the next feature release, not upcoming bugfix releases.
 
 # Release
 
@@ -29,7 +29,7 @@ When a release is ready, create a tag on the branch (`vX.X.X`) and do the follow
 - [ ] Update both webpages with the release tarballs and with news items: https://charm.cs.illinois.edu/download/,
 https://charm.cs.illinois.edu/news,
 and http://charmplusplus.org/download/ 
-- [ ] The Charm++ wikipedia page also has the current release info, so update it: https://en.wikipedia.org/wiki/Charm%2B%2B
+- [ ] The Charm++ Wikipedia page also has the current release info, so update it: https://en.wikipedia.org/wiki/Charm%2B%2B
 - [ ] Modify the charm-latest.tar.gz link to point to the new release.
 - [ ] Update the tar files on the web server using `./package_tarball.sh --release`.
 - [ ] Update the tar files for Projections & CharmDebug too.
