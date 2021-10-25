@@ -23,7 +23,7 @@
 
 # Release
 
-When a release is ready, create a tag on the branch (`vX.X.X`) and do the following:
+When a release is ready, create and push a tag on the branch (`vX.X.X`) and do the following:
 
 - [ ] Add release notes to `CHANGES`, and update the version numbers in `configure.ac` and `CMakeLists.txt`.
 - [ ] Update both webpages with the release tarballs and with news items: https://charm.cs.illinois.edu/download/,
@@ -35,6 +35,7 @@ and http://charmplusplus.org/download/
 - [ ] Update the tar files for Projections & CharmDebug too.
 - [ ] Email charm.cs mailing list announcing the release with the release notes.
 - [ ] Close out the release on GitHub's roadmap, update mainline charm `CHANGES`, `README.md`, etc.
+- [ ] Create release on GitHub (https://github.com/UIUC-PPL/charm/releases/new, use existing tag name)
 - [ ] Create a new release of the manual on readthedocs.io
 - [ ] Update the Spack package.
 - [ ] Add announcement to https://github.com/UIUC-PPL/charm/discussions
