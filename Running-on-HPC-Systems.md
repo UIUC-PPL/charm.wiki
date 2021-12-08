@@ -8,11 +8,11 @@
 
 `srun --partition=debug --pty --account=[your account #] --nodes=1 --ntasks-per-node=4 --cpus-per-task=4 --mem=32G -t 00:30:00 --wait=0 --export=ALL /bin/bash`
 
-** Build Charm++ (with UCX machine layer)
+**Build Charm++ (with UCX machine layer)**
 
 `./build charm++ ucx-linux-x86_64 smp -j --with-production`
 
-** Run a Charm++ application
+**Run a Charm++ application**
 
 `srun --cpu_bind=cores --mpi=pmi2 ./hello +ppn 3 +pemap L0-2,4-6,8-10,12-14 +commap L3,7,11,15`
 
