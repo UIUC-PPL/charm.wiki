@@ -6,6 +6,7 @@
 
 - [Quickstart](https://github.com/UIUC-PPL/charm/wiki/.Quickstart)
 - [Manual](https://charm.readthedocs.io/)
+- [Running on HPC Systems](https://github.com/UIUC-PPL/charm/wiki/Running-on-HPC-Systems)
 
 ### Developers
 
