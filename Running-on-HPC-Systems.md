@@ -2,7 +2,7 @@
 
 **Load modules**
 
-`module load cuda/11.4.2 gdrcopy/2.2 cmake libevent/2.1.8`
+`module load cmake`
 
 **Get an interactive job**
 
