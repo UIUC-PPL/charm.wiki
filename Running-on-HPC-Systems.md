@@ -10,6 +10,7 @@
 
 **Build Charm++**
 
+`./build charm++ pamilrts-linux-ppc64le smp -j --with-production`
 
 ## SDSC Expanse
 
