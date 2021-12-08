@@ -1,3 +1,16 @@
+## OLCF Summit
+
+**Load modules**
+
+`module load cuda/11.4.2 gdrcopy/2.2 cmake libevent/2.1.8`
+
+**Get an interactive job**
+
+`bsub -W 2:00 -nnodes 1 -P [your project ID] -q debug -alloc_flags "smt1" -Is /bin/bash`
+
+**Build Charm++**
+
+
 ## SDSC Expanse
 
 **Load modules**
