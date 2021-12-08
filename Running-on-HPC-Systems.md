@@ -14,7 +14,7 @@
 
 **Run a Charm++ application**
 
-`jsrun -n2 -a1 -c21 -K1 -r2 ./hello +ppn 20 +pemap L0-19 +commap L20
+`jsrun -n2 -a1 -c21 -K1 -r2 ./hello +ppn 20 +pemap L0-19 +commap L20`
 
 ## SDSC Expanse
 
