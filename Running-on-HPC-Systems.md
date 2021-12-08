@@ -12,6 +12,10 @@
 
 `./build charm++ pamilrts-linux-ppc64le smp -j --with-production`
 
+**Run a Charm++ application**
+
+`jsrun -n2 -a1 -c21 -K1 -r2 ./hello +ppn 20 +pemap L0-19,21-40 +commap L20,41
+
 ## SDSC Expanse
 
 **Load modules**
