@@ -4,6 +4,7 @@ Welcome to the Charm++ wiki! This wiki contains information about developing Cha
 
 - [Charm++ Quickstart](https://github.com/UIUC-PPL/charm/wiki/.Quickstart) - read this first if you are new to Charm++.
 - [Charm++ Documentation](https://charm.readthedocs.io/) - the Charm++ manual.
+- [Running on HPC Systems](https://github.com/UIUC-PPL/charm/wiki/Running-on-HPC-Systems) - information about running Charm++ on HPC systems.
 
 ## Charm++ development
 
