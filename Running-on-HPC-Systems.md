@@ -8,7 +8,7 @@
 
 `bsub -W 2:00 -nnodes 1 -P [your project ID] -q debug -alloc_flags "smt1" -Is /bin/bash`
 
-**Build Charm++**
+**Build Charm++ (with PAMILRTS machine layer)**
 
 `./build charm++ pamilrts-linux-ppc64le smp -j --with-production`
 
