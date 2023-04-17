@@ -47,13 +47,14 @@ Install MSYS2, fully following the instructions. When complete, open *MSYS2 MinG
 
 First, launch these shortcuts. Alternatively, you can skip this two-step terminal creation procedure and instead adapt `src/arch/win/vsenv.sh` from the Charm repository to your system.
 
-#### VS 2017 / VS 2019
+#### VS 2017 / VS 2019 / VS 2022
 
-In the Start Menu, navigate to `Visual Studio 201X\Visual Studio Tools\VC` and run *x64 Native Tools Command Prompt for VS 201X*.
+In the Start Menu, navigate to `Visual Studio 20XX\Visual Studio Tools\VC` and run *x64 Native Tools Command Prompt for VS 20XX*.
 
-Alternatively, run the following command:
+Alternatively, run one of the following commands:
 
-    "C:\Program Files (x86)\Microsoft Visual Studio\201X\BuildTools\VC\Auxiliary\Build\vcvars64.bat"
+    "C:\Program Files\Microsoft Visual Studio\20XX\BuildTools\VC\Auxiliary\Build\vcvars64.bat"
+    "C:\Program Files (x86)\Microsoft Visual Studio\20XX\BuildTools\VC\Auxiliary\Build\vcvars64.bat"
 
 #### VS 2015
 
