@@ -173,9 +173,11 @@ https:// etc. get parsed as links automatically.
 
 Citations
 ---------
+TODO
 
 Footnotes
 ---------
+TODO
 
 Syntax highlighting for CI files
 ================================
