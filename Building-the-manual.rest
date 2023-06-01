@@ -109,7 +109,7 @@ Code
          call foo()
          call bar()
 
-  `charmci` can also be specified as the language for ci-files, enabled by https://bitbucket.org/birkenfeld/pygments-main/pull-requests/788.
+  `charmci` can also be specified as the language for ci-files.
 
 Figures
 -------
