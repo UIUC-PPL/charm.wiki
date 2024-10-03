@@ -6,10 +6,10 @@ This tutorial will quickly familiarize MPI programmers with the process of using
 
 CharmMPI and Charm++ are distributed primarily in source code form. Building from source is straightforward. Prerequisites for the build include Bash, GNU Make, CMake, and a standard toolchain with support for C++11 (and optionally Fortran). This tutorial assumes GCC, Charm++'s default on Linux.
 
-First, download a copy of the Charm++ and CharmMPI source code. We recommend the latest development revision from our Git repository. For commercial users, this code is provided **for evaluation purposes only**, while for academic and non-profit use, it is available free of charge. For commercial licensing, please contact info@hpccharm.com.
+First, download a copy of the Charm++ and CharmMPI source code. We recommend the latest development revision from our Git repository.
 
 ```sh
-git clone https://github.com/UIUC-PPL/charm.git
+git clone https://github.com/charmplusplus/charm.git
 ```
 
 For initial experiments, build CharmMPI with standard Ethernet as its network layer. For production runs, we include the `--with-production` parameter in the CharmMPI build command, which will enable compiler optimizations and disable some runtime checks for programming errors that only need to be caught during development of new code. We will also pass the `smp` parameter to enable Symmetric Multi-Processor support -- or, in other words, multithreading.
