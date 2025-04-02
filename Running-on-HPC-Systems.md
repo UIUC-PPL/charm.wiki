@@ -34,3 +34,24 @@
 
 `srun --cpu_bind=cores --mpi=pmi2 ./hello +ppn 3 +pemap L0-2,4-6,8-10,12-14 +commap L3,7,11,15`
 
+## NCSA Delta
+
+**Load modules**
+
+`module load libfabric/1.15.2.0 cray-pmi/6.1.13`
+
+**Get an interactive job (2 nodes, 128 PEs total, non-SMP, for 1 hour, on the PPL account)**
+
+`salloc --partition=cpu-interactive --nodes=2 --ntasks-per-node=64 --cpus-per-task=1 --account=mzu-delta-cpu --time=01:00:00`
+
+**Get an interactive job (2 nodes, 112 PEs, PPN=7, SMP, for 1 hour, on the PPL account)**
+
+`salloc --partition=cpu-interactive --nodes=2 --ntasks-per-node=8 --cpus-per-task=8 --account=mzu-delta-cpu --time=01:00:00`
+
+**Build Charm++ (with OFI layer, non-SMP)**
+
+`./buildold charm++ ofi-linux-x86_64 cxi slurmpmi2cray --with-production -j16`
+
+**Build Charm++ (with OFI layer, SMP)**
+
+`./buildold charm++ ofi-linux-x86_64 cxi smp slurmpmi2cray --with-production -j16`
